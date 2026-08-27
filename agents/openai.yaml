@@ -1,0 +1,4 @@
+interface:
+  display_name: "Watercolor Travel Sticker"
+  short_description: "Create warm hand-inked watercolor travel stickers"
+  default_prompt: "Use $watercolor-travel-sticker to create a transparent travel-journal sticker illustration of my subject."
